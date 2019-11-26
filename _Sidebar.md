@@ -2,6 +2,10 @@
 
 _Dev Environment_
 
+* Preparing for Development
+* GitHub Workflow
+* Developing with Minikube
+
 _Writing Code_
 
 * Common Packages
@@ -11,7 +15,13 @@ _Writing Code_
 
 _Pull Requests_
 
+* Writing Good Pull Requests
+* Reviewing Pull Requests
+
 _Testing_
+
+* SPIRE Test Framework
 
 _Misc_
 * [Roadmap](https://github.com/spiffe/spire/wiki/Roadmap)
+* Release Notes
