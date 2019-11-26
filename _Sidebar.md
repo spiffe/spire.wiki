@@ -4,10 +4,10 @@ _Dev Environment_
 
 _Writing Code_
 
-Common Packages
-Development Conventions
-Writing Fast and Lean Code
-Writing Reference Docs
+* Common Packages
+* Development Conventions
+* Writing Fast and Lean Code
+* Writing Reference Docs
 
 _Pull Requests_
 
