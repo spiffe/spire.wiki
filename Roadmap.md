@@ -2,7 +2,7 @@
 
 - Support for JWT-SVID in Nested SPIRE Topologies
 - An updated version of SPIRE Management APIs 
-Expand existing client libraries (Go-spiffe)
+- Expand existing client libraries (Go-spiffe)
 
 
 ### Medium-Term
