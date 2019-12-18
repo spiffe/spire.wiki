@@ -8,7 +8,7 @@
 ### Medium-Term
 
 - Key Revocation and Forced Rotation
-- Clustering of HA SPIRE Servers without the use of an external database
+- Clustering of SPIRE Servers without the use of an external database
 - Support for supply chain provenance attestation by verification of binary signing (TUF, in-toto)
 - Expand support of TPM node attestation to provide first-class verification and identification of TPM metadata
 
