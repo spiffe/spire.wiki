@@ -2,4 +2,3 @@
 
 _Misc_
 * [Roadmap](https://github.com/spiffe/spire/wiki/Roadmap)
-* Release Notes
