@@ -1,5 +1,5 @@
 Coming up 
-* Break-glass mode to temporarily allow expired certificates while troubleshooting infrastructure unavailability.
+* Break-glass mode to temporarily allow expired certificates while troubleshooting infrastructure unavailability
 * Refactor the SPIRE Server APIs to be more granular, approachable, clear in purpose, and generalized
 * Documentation and integrations for critical use cases
 * Improve client libraries (Go and Java)
