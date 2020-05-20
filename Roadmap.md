@@ -11,7 +11,7 @@ Medium-Term
 * Productionize Kubernetes deployments to adhere to security best practices  
 * Expand support of TPM node attestation to provide first-class verification and identification of TPM metadata
 * Improve health-check subsystem
-* How does core SPIRE expose service facilities to to plugins and plugins expose services SPIRE core can utilize in exchange.
+* How does core SPIRE expose service facilities to to plugins and plugins expose services SPIRE core can utilize in exchange
 
 Long-Term
 * Use SPIRE on workloads running on platforms where installing an agent is not possible
