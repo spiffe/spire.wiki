@@ -1,10 +1,13 @@
-**Coming up**
-
-* Break-glass mode to temporarily allow expired certificates while troubleshooting infrastructure unavailability
+**Recently completed**
 * Refactor the SPIRE Server APIs to be more granular, approachable, clear in purpose, and generalized
 * Documentation and integrations for critical use cases
 * Improve client libraries (Go and Java)
-* Simplify upgrades to new versions and simplify technical debt around datastore plugins
+* Simplify upgrades to new versions 
+
+**Coming up**
+
+* Break-glass mode to temporarily allow expired certificates while troubleshooting infrastructure unavailability
+* Simplify technical debt around datastore plugins
 
 **Medium-Term**
 
