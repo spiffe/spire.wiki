@@ -4,7 +4,7 @@
 * Improve client libraries (Go and Java)
 * Simplify upgrades to new versions 
 
-**Near-Term**
+**Near-Term and Medium-Term**
 
 * Key Revocation and Forced Rotation
 * Ensure error messages are indicative of a direction towards resolution 
