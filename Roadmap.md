@@ -4,19 +4,14 @@
 * Improve client libraries (Go and Java)
 * Simplify upgrades to new versions 
 
-**Coming up**
-
-* Break-glass mode to temporarily allow expired certificates while troubleshooting infrastructure unavailability
-* Simplify technical debt around datastore plugins
-
-**Medium-Term**
+**Near-Term**
 
 * Key Revocation and Forced Rotation
 * Ensure error messages are indicative of a direction towards resolution 
 * Productionize Kubernetes deployments to adhere to security best practices  
 * Expand support of TPM node attestation to provide first-class verification and identification of TPM metadata
 * Improve health-check subsystem
-* How does core SPIRE expose service facilities to to plugins and plugins expose services SPIRE core can utilize in exchange
+* How does core SPIRE expose service facilities to plugins and plugins expose services SPIRE core can utilize in exchange
 
 **Long-Term**
 
